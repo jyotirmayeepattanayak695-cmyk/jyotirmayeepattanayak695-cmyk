@@ -15,7 +15,6 @@ I love building clean and simple websites using HTML, CSS & JavaScript.
 
 ### 📫 Contact Me
 - Email: jyotirmayeepattanayak695@gmail.com
-- Phone: 9040179270
 - Location: Odisha, India
 
 ### 🎯 Goal
